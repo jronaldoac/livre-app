@@ -11,7 +11,7 @@
 <body><div id="root"></div><div class="overlay" id="overlay"><div class="modal"><button class="close" onclick="closeModal()">×</button><div id="modalContent"></div></div></div>
 <script>
 var $=function(s){return document.querySelector(s)},today=function(){return new Date().toLocaleDateString('en-CA')},days=function(a,b){return Math.max(0,Math.floor((new Date(b+'T12:00:00')-new Date(a+'T12:00:00'))/86400000))};
-var data;try{data=JSON.parse(localStorage.getItem('livre-data'))}catch(e){}data=data||{name:'',baseline:15,price:.5,start:today(),logs:[]};var tab='inicio';
+var data;try{data=JSON.parse(localStorage.getItem('livre-data'))}catch(e){}data  =data||{name:'',baseline:15,price:.5,start:today(),logs:[]};var tab='inicio';
 function save(){localStorage.setItem('livre-data',JSON.stringify(data))}
 function logToday(){var x=data.logs.find(function(v){return v.date===today()});return x?x.count:0}
 function streak(){var n=0;for(var i=0;i<365;i++){var d=new Date();d.setDate(d.getDate()-i);var k=d.toLocaleDateString('en-CA');var l=data.logs.find(function(x){return x.date===k});if(l&&l.count===0)n++;else if(i>0)break}return n}
