@@ -1,1 +1,19 @@
-{"name":"LIVRE — Um dia de cada vez","short_name":"LIVRE","description":"Acompanhe sua jornada para viver sem cigarro.","start_url":"./","scope":"./","display":"standalone","background_color":"#0b1110","theme_color":"#0b1110","orientation":"portrait"}
+{
+  "name": "LIVRE — Um dia de cada vez",
+  "short_name": "LIVRE",
+  "description": "Acompanhe sua jornada para viver sem cigarro.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1110",
+  "theme_color": "#0b1110",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
